@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panadería Bikini · Cambutal</title>
+<meta name="description" content="Pan de verdad en Cambutal, Panamá. Masa madre, croissants hechos a mano y bollería horneada aquí cada mañana.">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="img/icon-192.png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;500;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:#2a3442;font-family:'Quicksand',sans-serif;background-color:#eee8df;background-image:url("img/fondo.svg");background-size:420px 420px;overflow-x:hidden}
+a{color:#4f5f72}a:hover{color:#2a3442}
+img{display:block;max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding-left:24px;padding-right:24px}
+.big{margin:0;font-family:'Comfortaa',sans-serif;font-weight:700;letter-spacing:-0.05em;color:#4f5f72}
+.btn{min-height:48px;padding:0 22px;border-radius:24px;background:#c43c42;color:#fff;text-decoration:none;display:inline-flex;align-items:center;font-weight:700}
+.btn:hover{background:#a93237;color:#fff}
+.btn.claro{background:#fbf8f3;color:#2a3442}.btn.claro:hover{background:#fff}
+.btn.grande{min-height:56px;padding:0 28px;border-radius:28px;font-size:16px}
+header{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;padding-top:22px;padding-bottom:22px}
+nav{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;font-weight:700;font-size:15px}
+nav .enlace{text-decoration:none}
+.hero{padding-top:8px;padding-bottom:40px;display:flex;flex-direction:column;gap:10px}
+.hero h1{font-size:clamp(76px,15vw,220px);line-height:.88}
+.hero p{margin:0;flex:1 1 360px;font-size:20px;line-height:1.5;font-weight:500;max-width:560px}
+.fila{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-end;justify-content:space-between;margin-top:10px}
+.botones{display:flex;flex-wrap:wrap;gap:12px}
+.foto{width:100%;object-fit:cover;border-radius:36px}
+#carta{background:#fbf8f3}
+.carta{padding-top:72px;padding-bottom:72px;display:flex;flex-direction:column;gap:28px}
+h2.big{font-size:clamp(52px,9vw,128px);line-height:.9}
+.rejilla{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.pieza img{width:100%;aspect-ratio:1;border-radius:28px;object-fit:cover}
+.pieza div{display:flex;justify-content:space-between;gap:12px;align-items:baseline;margin-top:12px;font-family:'Comfortaa',sans-serif;font-weight:700;font-size:20px}
+.pieza div span:last-child{color:#c43c42}
+#cafe{padding-top:80px;padding-bottom:80px;display:flex;flex-wrap:wrap;gap:40px;align-items:center}
+#cafe h2{font-size:clamp(76px,14vw,200px);line-height:.85;letter-spacing:-0.06em;color:#c43c42}
+#cafe p{margin:0;font-size:19px;line-height:1.55;font-weight:500;max-width:460px}
+#encargos{background:#4f5f72;color:#fbf8f3}
+#encargos h2{color:#fbf8f3}
+.encargos{padding-top:80px;padding-bottom:80px;display:flex;flex-direction:column;gap:32px}
+.tarjetas{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.tarjeta{background:#fbf8f3;color:#2a3442;border-radius:28px;padding:26px;display:flex;flex-direction:column;gap:12px}
+.tarjeta b{font-family:'Comfortaa',sans-serif;font-size:22px;line-height:1.15}
+.tarjeta span{font-size:16px;line-height:1.5;font-weight:500;flex-grow:1}
+.tarjeta .btn{align-self:flex-start}
+footer{padding-top:64px;padding-bottom:48px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px;align-items:start}
+footer div{display:flex;flex-direction:column;gap:6px;font-weight:500;line-height:1.5}
+footer a{font-weight:700}
+@media (max-width:700px){
+  nav .enlace{display:none}
+  .hero p,#cafe p{font-size:18px}
+  .foto{border-radius:28px}
+}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <img src="img/logo.png" alt="bikini" style="height:56px;width:auto">
+  <nav>
+    <a class="enlace" href="#carta">carta</a>
+    <a class="enlace" href="#cafe">café</a>
+    <a class="enlace" href="#encargos">encargos</a>
+    <a class="btn" href="https://artisanalbakerycambutal.com/">abrir la tienda</a>
+  </nav>
+</header>
+
+<section class="wrap hero">
+  <span style="font-weight:700;font-size:15px;color:#4f5f72">panadería artesanal · cambutal, panamá</span>
+  <h1 class="big">pan de<br>verdad.</h1>
+  <svg width="100%" height="24" viewBox="0 0 600 24" preserveAspectRatio="none" aria-hidden="true" style="max-width:640px"><path d="M3 12 C80 2 140 22 220 12 S360 2 440 12 S560 22 597 10" fill="none" stroke="#d8494f" stroke-width="5" stroke-linecap="round"/></svg>
+  <div class="fila">
+    <p>Masa madre con fermentación lenta, croissants hechos a mano con mantequilla y bollería horneada aquí cada mañana. Elige, paga desde el móvil y llévate tu pan.</p>
+    <div class="botones">
+      <a class="btn grande" href="https://artisanalbakerycambutal.com/">comprar desde el móvil</a>
+      <a class="btn grande claro" href="#visitanos">cómo llegar</a>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" style="padding-bottom:72px">
+  <img class="foto" src="img/fachada.jpg" alt="Fachada de la panadería Bikini con su mural en Cambutal" style="aspect-ratio:16/8">
+</section>
+
+<section id="carta">
+  <div class="wrap carta">
+    <h2 class="big">del horno</h2>
+    <div class="rejilla">
+      <div class="pieza"><img src="img/pan.jpg" alt="Pan campesino de masa madre" loading="lazy"><div><span>pan campesino</span><span>$5</span></div></div>
+      <div class="pieza"><img src="img/croissant.jpg" alt="Croissant" loading="lazy"><div><span>croissant</span><span>$1.25</span></div></div>
+      <div class="pieza"><img src="img/almendras.jpg" alt="Croissant de almendras" loading="lazy"><div><span>croissant de almendras</span><span>$2.25</span></div></div>
+      <div class="pieza"><img src="img/painchoc.jpg" alt="Pain au chocolat" loading="lazy"><div><span>pain au chocolat</span><span>$1.75</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="cafe" class="wrap">
+  <div style="flex:1 1 380px;min-width:0;display:flex;flex-direction:column;gap:16px">
+    <h2 class="big">café</h2>
+    <p>Sírvete tú mismo en la máquina y paga después. Cada café suma un sello: con 10, el siguiente va por la casa.</p>
+  </div>
+  <img class="foto" src="img/tazas.jpg" alt="Tazas de cerámica de la panadería" loading="lazy" style="flex:1 1 480px;min-width:0;aspect-ratio:3/1.4">
+</section>
+
+<section id="encargos">
+  <div class="wrap encargos">
+    <h2 class="big">encargos</h2>
+    <div class="tarjetas">
+      <div class="tarjeta"><b>cesta «pan de la semana»</b><span>Pan y bollería cada semana para tu casa o alquiler vacacional. Te confirmamos precio y día por WhatsApp.</span><a class="btn" href="https://wa.me/50762951298?text=Hola%2C%20quiero%20la%20cesta%20%C2%ABPan%20de%20la%20semana%C2%BB">pedir mi cesta</a></div>
+      <div class="tarjeta"><b>caja para grupos</b><span>¿Hostal, surf camp o grupo? Te preparamos una caja surtida grande.</span><a class="btn" href="https://wa.me/50762951298?text=Hola%2C%20quiero%20una%20caja%20para%20grupos">pedir caja</a></div>
+      <div class="tarjeta"><b>talleres y degustaciones</b><span>Aprende a hacer pan o nuestro Bikini, en grupo o en privado.</span><a class="btn" href="https://wa.me/50762951298?text=Hola%2C%20quiero%20reservar%20un%20taller">reservar taller</a></div>
+    </div>
+  </div>
+</section>
+
+<footer id="visitanos" class="wrap">
+  <img src="img/logo.png" alt="bikini" style="height:72px;width:auto">
+  <div><b>dónde</b><span>Calle principal, frente a La Tiendita Hermanos Valdés, Cambutal</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Panader%C3%ADa%20Bikini%2C%20Cambutal">cómo llegar →</a></div>
+  <div><b>cuándo</b><span>lunes a sábado, 6:30 – 18:00<br>domingo cerrado</span></div>
+  <div><b>escríbenos</b><a href="https://wa.me/50762951298">WhatsApp · 6295-1298</a><a href="https://www.instagram.com/bikinipanaderia/">Instagram · @bikinipanaderia</a></div>
+</footer>
+</body>
+</html>
