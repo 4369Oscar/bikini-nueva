@@ -284,10 +284,10 @@ button.sec{background:#fbf8f3;color:#2a3442;border:1.5px solid #d4ccc0}
 
 /* Secciones: la grande queda en su sitio y, al bajar, aparece una barra fina fija aparte (no cambia el alto de la página) */
 .chips.nav{position:static!important}
-#navmini{position:fixed;left:0;right:0;top:0;z-index:40;display:flex;gap:8px;overflow-x:auto;padding:8px 12px;padding-top:calc(8px + env(safe-area-inset-top,0px));background:rgba(238,232,223,.96);backdrop-filter:blur(6px);box-shadow:0 6px 12px -8px rgba(42,52,66,.35);scrollbar-width:none;transform:translateY(-110%);transition:transform .2s}
+#navmini{position:fixed;left:0;right:0;top:0;z-index:40;display:flex;flex-wrap:wrap;justify-content:center;gap:5px 6px;overflow:hidden;padding:6px 10px;padding-top:calc(8px + env(safe-area-inset-top,0px));background:rgba(238,232,223,.96);backdrop-filter:blur(6px);box-shadow:0 6px 12px -8px rgba(42,52,66,.35);scrollbar-width:none;transform:translateY(-110%);transition:transform .2s}
 #navmini::-webkit-scrollbar{display:none}
 #navmini.on{transform:none}
-#navmini button{flex:none;white-space:nowrap;font-family:'Comfortaa',sans-serif;font-weight:700;text-transform:lowercase;font-size:16px;min-height:44px;padding:8px 16px;border-radius:999px;background:#fbf8f3;color:#4f5f72;border:1.5px solid #4f5f72}
+#navmini button{flex:none;white-space:nowrap;font-family:'Comfortaa',sans-serif;font-weight:700;text-transform:lowercase;font-size:13.5px;min-height:31px;padding:4px 11px;border-radius:999px;background:#fbf8f3;color:#4f5f72;border:1.5px solid #4f5f72}
 @media(min-width:700px){#navmini{justify-content:center}}
 /* Final de la página más grande */
 .foot>.fl{gap:10px}
@@ -1018,7 +1018,7 @@ render();
 <script>
 (function(){var m=document.createElement('div');m.id='navmini';m.setAttribute('aria-hidden','true');document.body.appendChild(m);var on=false;
 function chk(){var n=document.querySelector('.chips.nav');var st=n?n.getBoundingClientRect().bottom<0:false;
-if(st&&!on){m.innerHTML='';n.querySelectorAll('button').forEach(function(b){var c=document.createElement('button');c.type='button';c.textContent=b.textContent;c.onclick=function(){b.click()};m.appendChild(c)});}
+if(st&&!on){m.innerHTML='';n.querySelectorAll('button').forEach(function(b){var c=document.createElement('button');c.type='button';c.textContent=b.textContent.replace(/^[^\p{L}]+/u,'').trim();c.onclick=function(){b.click()};m.appendChild(c)});}
 if(st!==on){on=st;m.classList.toggle('on',on);m.setAttribute('aria-hidden',on?'false':'true')}}
 addEventListener('scroll',chk,{passive:true});addEventListener('resize',chk);setInterval(chk,700);})();
 </script>
