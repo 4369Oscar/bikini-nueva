@@ -225,6 +225,54 @@ button.sec{background:#fbf8f3;color:#2a3442;border:1.5px solid #d4ccc0}
 .toast{border-radius:999px;background:#4f5f72}
 @media(min-width:700px){.bar{left:max(10px,calc((100% - 940px)/2));right:max(10px,calc((100% - 940px)/2))}}
 @media(min-width:1200px){body[data-v=shop] .bar{left:max(10px,calc((100% - 1140px)/2));right:max(10px,calc((100% - 1140px)/2));padding-left:22px;padding-right:12px}}
+
+/* ===== Parte de abajo con el diseño de la web ===== */
+.foot{text-align:left;margin-top:40px;display:grid;gap:18px}
+.foot *{letter-spacing:0}
+.foot>.metal{display:none}
+.foot .mut,.foot p{font-size:16px;line-height:1.5;color:#5d6877}
+.cbtn,.adcta{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:48px;padding:0 22px;border-radius:999px;background:#c43c42;color:#fff;font-weight:700;text-decoration:none;border:0}
+.cbtn.wa{background:#c43c42}
+.cbtn:hover{background:#a93237}
+/* Horneado + encargos: banda pizarra a todo el ancho, como en la web */
+.extras{margin:20px calc(50% - 50vw) 0;width:100vw;border-radius:0;background:#4f5f72!important;box-shadow:none;color:#fbf8f3;padding:64px max(20px,calc((100vw - 1160px)/2)) 72px;display:grid;grid-template-columns:1fr;gap:16px;align-items:stretch}
+.extras>.bake,.extras>h3{grid-column:1/-1}
+.extras .bake{margin:0 0 18px;display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline}
+.extras .bake h3{margin:0;font-family:'Comfortaa',sans-serif;font-weight:700;font-size:15px;letter-spacing:3px;text-transform:uppercase;color:#f3b9bb}
+.extras .bake .row{display:flex;flex-wrap:wrap;gap:4px 14px;padding:0;font-size:18px}
+.extras .bake .row span{text-align:left!important;color:#dfe4ea}
+.extras h3.big{margin:0 0 8px;font-family:'Comfortaa',sans-serif;font-weight:700;text-transform:lowercase;letter-spacing:-.05em;line-height:.9;font-size:clamp(52px,11vw,128px);color:#fbf8f3}
+.extras .exr{border:0;background:#fbf8f3;color:#2a3442;border-radius:28px;padding:26px;display:flex}
+.extras .exe{display:none}
+.extras .exr>div:not(.exe){display:flex;flex:1;flex-direction:column;gap:10px}
+.extras .exr b{font-family:'Comfortaa',sans-serif;font-size:22px;line-height:1.15}
+.extras .exr p.mut{margin:0!important;flex-grow:1;font-weight:500}
+.extras .exr .cbtn{align-self:flex-start}
+/* Contacto: como el pie de la web */
+.contact{max-width:none!important;margin:0;padding:48px 0 8px;background:transparent!important;box-shadow:none;border-radius:0;display:grid;grid-template-columns:1fr;gap:10px 28px;align-items:start}
+.contact h3{grid-column:1/-1;margin:0 0 4px;font-family:'Comfortaa',sans-serif;font-weight:700;text-transform:lowercase;letter-spacing:-.05em;line-height:.95;font-size:clamp(52px,11vw,128px);color:#c43c42;padding-bottom:20px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 24' preserveAspectRatio='none'%3E%3Cpath d='M3 12 C80 2 140 22 220 12 S360 2 440 12 S560 22 597 10' fill='none' stroke='%23d8494f' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat left bottom/min(70%,420px) 18px}
+.contact>.mut{grid-column:1/-1;margin:0 0 6px!important}
+.contact .cbtns{display:flex;flex-wrap:wrap;gap:10px}
+.contact .cbtn{background:#c43c42}.contact .cbtn.wa{background:#4f5f72}
+.contact .ctel{text-align:left;margin:0;font-family:'Comfortaa',sans-serif;font-weight:700;font-size:20px;color:#2a3442;align-self:center}
+.contact .cline{margin:0;font-size:16px;line-height:1.5;color:#2a3442;font-weight:600}
+.contact .cline small{color:#c43c42;font-weight:700}
+/* Proveedores, recomendados e instalar */
+.sups,.ads,.instcard{max-width:none!important;margin:0;padding:24px;border-radius:28px}
+.sups h3,.ads h3{font-family:'Comfortaa',sans-serif;font-weight:700;font-size:30px;letter-spacing:-.03em;color:#4f5f72;margin:0 0 6px}
+.supg{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.supc{border:0;background:#fff;border-radius:22px}
+.adc{border-top:1px dashed #ddd5c9}.ade{background:#eee8df;border-radius:18px}
+.adl{border-radius:999px;border-color:#d4ccc0}
+.adcta{margin-top:14px;background:transparent;color:#c43c42;border:1.5px dashed #c43c42}
+.instcard{justify-self:start;max-width:520px!important;background:#fbf8f3;color:#4f5f72}
+.instcard b{color:#c43c42}
+.foot>.fl{justify-content:flex-start!important;gap:8px}
+.foot>.fl button.sec{border-radius:999px;padding:9px 16px;font-size:14px}
+.foot>p.mut:last-child{font-family:'Comfortaa',sans-serif;font-weight:700;color:#4f5f72;padding:10px 0 20px}
+@media(min-width:760px){.extras{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:900px){.contact{grid-template-columns:auto auto 1fr 1fr}.contact .cbtns{flex-wrap:nowrap}.foot{grid-template-columns:1fr 1fr}.foot>*{grid-column:1/-1}.foot>.sups,.foot>.ads{grid-column:auto}}
+@media(max-width:600px){.extras{padding:48px 16px 56px}.extras .exr{padding:22px}}
 </style>
 <meta name="robots" content="noindex">
 </head>
@@ -338,8 +386,8 @@ const BAKE=[['Lun–Sáb · cada mañana','Pan del día, croissants, pain au cho
 function extrasBox(){const bake=(Array.isArray(S.bake)&&S.bake.length?S.bake:BAKE).filter(r=>r&&r[0]);
   const row=(e,ttl,txt,btn,msg)=>{const u=waTo(t(msg));return h('div',{class:'exr'},h('div',{class:'exe'},e),h('div',{style:'flex:1'},h('b',{},t(ttl)),h('p',{class:'mut',style:'margin:2px 0 6px'},t(txt)),u?h('a',{class:'cbtn wa',href:u,target:'_blank',rel:'noopener'},'💬 '+t(btn)):null))};
   return h('div',{class:'extras'},
-    bake.length?h('div',{class:'bake'},h('h3',{},'🗓️ '+t('Calendario de horneado')),...bake.map(r=>h('div',{class:'row'},h('b',{},t(r[0])),h('span',{style:'text-align:right'},t(r[1]||''))))):null,
-    h('h3',{},'🧺 '+t('Encargos y más')),
+    bake.length?h('div',{class:'bake'},h('h3',{},t('Calendario de horneado')),...bake.map(r=>h('div',{class:'row'},h('b',{},t(r[0])),h('span',{style:'text-align:right'},t(r[1]||''))))):null,
+    h('h3',{class:'big'},t('Encargos y más')),
     row('🧺','Cesta «Pan de la semana»','Pan y bollería cada semana para tu casa o alquiler vacacional. Te confirmamos precio y día por WhatsApp.','Pedir mi cesta','Hola, me interesa la cesta «Pan de la semana» de Bikini.'),
     row('📦','Caja para grupos','¿Hostal, surf camp o grupo? Te preparamos una caja surtida grande.','Pedir caja','Hola, quiero encargar una caja surtida para un grupo.'),
     row('👩‍🍳','Talleres y degustaciones','Aprende a hacer pan o nuestro Bikini, en grupo o en privado.','Reservar taller','Hola, me interesa un taller o degustación en Panadería Bikini.'))}
@@ -741,7 +789,7 @@ function supLogo(a){return h('div',{class:'suplogo'},a.logo&&/^(https:|img\/)/.t
 function supUrl(a){return a.url&&/^https:\/\//.test(a.url)?a.url:null}
 function supsBox(){const A=(S.sup||[]).filter(a=>a&&a.name);if(!A.length)return null;const B=S.biz||{};let ph=((S.pay&&S.pay.yappy)||B.tel||'').replace(/\D/g,'');if(ph.length===8)ph='507'+ph;
   const card=a=>{const u=supUrl(a);return h(u?'a':'div',u?{class:'supc',href:u,target:'_blank',rel:'noopener'}:{class:'supc'},supLogo(a),h('b',{},a.name),a.demo?h('span',{class:'supx'},t('Ejemplo')):null,h('small',{},t(a.line||'')))};
-  return h('div',{class:'sups'},h('h3',{},'🤝 '+t('Nuestros proveedores')),h('p',{class:'mut'},t('Las marcas con las que hacemos tu pan y tu café.')),h('div',{class:'supg'},...A.map(card)),
+  return h('div',{class:'sups'},h('h3',{},t('Nuestros proveedores')),h('p',{class:'mut'},t('Las marcas con las que hacemos tu pan y tu café.')),h('div',{class:'supg'},...A.map(card)),
     ph?h('a',{class:'adcta',href:'https://wa.me/'+ph+'?text='+encodeURIComponent(t('Hola, soy proveedor y me gustaría mostrar mi marca en la app de la Panadería Bikini.')),target:'_blank',rel:'noopener'},'🏷️ '+t('¿Eres proveedor? Muestra tu marca aquí')):null)}
 function supLines(p){const A=(S.sup||[]).filter(a=>a&&a.name&&(a.for||[]).includes(p.id)).slice(0,2);if(!A.length)return null;
   return h('div',{},h('h4',{},t('Hecho con')),h('div',{style:'display:grid;gap:8px'},...A.map(a=>{const u=supUrl(a);return h('div',{class:'supline'},supLogo(a),h('div',{},h('b',{},a.name),a.demo?h('span',{class:'supx',style:'margin-left:6px'},t('Ejemplo')):null,h('p',{},t(a.line||'')),u?h('a',{href:u,target:'_blank',rel:'noopener'},t('Ver marca')+' →'):null))})))}
