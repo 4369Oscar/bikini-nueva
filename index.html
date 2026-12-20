@@ -281,6 +281,17 @@ button.sec{background:#fbf8f3;color:#2a3442;border:1.5px solid #d4ccc0}
 .chips.alfg button{font-size:16px;padding:10px 12px}
 .panel.boxbox b:first-child{font-family:'Comfortaa',sans-serif;font-weight:700;font-size:22px;letter-spacing:-.02em;color:#4f5f72}
 @media(min-width:700px){.chips.nav button{font-size:22px}}
+
+/* Barra de secciones compacta al hacer scroll */
+body.navpeg .chips.nav{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:8px;padding:8px 0;margin:0;scrollbar-width:none;box-shadow:0 6px 12px -8px rgba(42,52,66,.35)}
+body.navpeg .chips.nav::-webkit-scrollbar{display:none}
+body.navpeg .chips.nav button{flex:none;white-space:nowrap;font-size:16px;min-height:44px;padding:8px 16px;border-radius:999px;border-width:1.5px}
+/* Final de la página más grande */
+.foot>.fl{gap:10px}
+.foot>.fl button.sec{font-family:'Comfortaa',sans-serif;font-weight:700;font-size:18px;padding:14px 20px;min-height:54px;color:#4f5f72;border:2px solid #4f5f72}
+.foot>p.mut:last-child{letter-spacing:-.02em!important;font-size:clamp(24px,7vw,40px)!important;line-height:1.1;color:#4f5f72!important;background:transparent!important;padding:16px 0 30px}
+.adcta{font-size:17px;min-height:54px}
+@media(min-width:700px){body.navpeg .chips.nav{justify-content:center}}
 </style>
 <meta name="robots" content="noindex">
 </head>
@@ -1002,4 +1013,8 @@ render();
 </body>
 </html>
 
+<script>
+(function(){var on=false;function chk(){var n=document.querySelector('.chips.nav');if(!n)return;var p=n.previousElementSibling;var st=p?p.getBoundingClientRect().bottom<0:false;if(st!==on){on=st;document.body.classList.toggle('navpeg',on)}}
+addEventListener('scroll',chk,{passive:true});addEventListener('resize',chk);setInterval(chk,500);})();
+</script>
 </body></html>
