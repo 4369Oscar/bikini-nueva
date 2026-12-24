@@ -411,6 +411,10 @@ table,td,th{border-color:#3a3229}
 .mut,#app .mut,.foot .mut,.foot p,.sheet .mut,.ov .mut,.contact .cline,.nosotros p,.panel.story,.sbar .lt .hint,.sc2 .empty,.sc2 .added .tx small,.kp p{color:#d6cbb8!important}
 .cat+p.mut{font-size:16px}
 .instcard small,.instcard span{color:#d6cbb8!important}
+/* Tarjetas alineadas: misma caja para todas las fotos, foto entera dentro */
+.card .media{aspect-ratio:1/1!important;display:flex!important;align-items:center;justify-content:center;background:#0d0c0b!important}
+.card .media img{width:100%!important;height:100%!important;object-fit:contain!important}
+.card{height:100%}.card .body{display:flex;flex-direction:column;flex:1}.card .body .qty,.card .body>.fl:last-child{margin-top:auto}
 </style>
 </head>
 <body>
